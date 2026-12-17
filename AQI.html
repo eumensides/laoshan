@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>一口呼吸：从青岛的冬天看空气污染与健康</title>
+<meta name="claude:search" content="中文交互式科普网页，以青岛十二月空气为切入点，讲解PM2.5、臭氧、二氧化氮等污染物的来源与标准，空气污染与肺癌的关系、致癌机制，以及普通人的口罩、净化器和饮食防护建议。含浓度对照器和净化器计算器。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&display=swap">
+<style>
+:root{--bg:#eef1f0;--ink:#14262b;--sub:#4a5f64;--sea:#0f5c6e;--brick:#b8442f;--mist:#d9e2e1;--card:#f9fbfa;--line:#c3d0cf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a1e;--ink:#e3ecea;--sub:#9bb0b3;--sea:#5fb7c7;--brick:#e8836d;--mist:#1c2b30;--card:#152227;--line:#2c4047}}
+:root[data-theme="dark"]{--bg:#0f1a1e;--ink:#e3ecea;--sub:#9bb0b3;--sea:#5fb7c7;--brick:#e8836d;--mist:#1c2b30;--card:#152227;--line:#2c4047}
+*{box-sizing:border-box}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 52px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Noto Serif SC","Songti SC",SimSun,serif;line-height:1.35;margin:0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+nav a{white-space:nowrap;color:var(--sub);text-decoration:none;font-size:14px;padding:4px 12px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--mist);color:var(--ink);outline:none}
+section{max-width:860px;margin:0 auto;padding:64px 20px 8px}
+.hero{padding-top:56px}
+h1{font-size:clamp(34px,8vw,64px);font-weight:900;letter-spacing:.02em}
+h2{font-size:clamp(26px,5vw,36px);margin-bottom:6px}
+h3{font-size:19px;margin:22px 0 6px}
+.lead{color:var(--sub);font-size:18px;max-width:34em}
+.note{background:var(--mist);border-left:4px solid var(--brick);padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px;color:var(--sub);margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 16px}
+button[aria-pressed="true"]{background:var(--sea);color:var(--bg);border-color:var(--sea)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+.kv{display:grid;grid-template-columns:5.5em 1fr;gap:4px 12px;margin:12px 0}.kv b{color:var(--sea)}
+.track{position:relative;height:14px;background:var(--mist);border-radius:7px;margin:34px 0 26px}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:7px;background:var(--brick);transition:width .25s}
+.mk{position:absolute;top:-22px;font-size:12px;color:var(--sub);transform:translateX(-50%);white-space:nowrap}
+.mk::after{content:"";position:absolute;left:50%;top:20px;height:18px;border-left:2px dashed var(--sea)}
+input[type=range]{width:100%;accent-color:var(--brick)}
+input[type=number]{font:inherit;width:5em;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.big{font-family:"Noto Serif SC",serif;font-size:42px;font-weight:900;color:var(--brick);line-height:1.1}
+.lvl{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.lvl button{border-left-width:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stats .card{margin:0}
+.steps{display:flex;gap:6px;margin:14px 0}
+.steps button{flex:1;border-radius:10px;padding:8px 2px;font-size:14px}
+ul{padding-left:1.2em}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.scroll{overflow-x:auto}
+footer{max-width:860px;margin:48px auto 40px;padding:0 20px;font-size:13px;color:var(--sub)}
+svg{max-width:100%;height:auto}
+</style>
+</head>
+<body>
+<nav><a href="#hero">开篇</a><a href="#qd">青岛十二月</a><a href="#world">全球与中国</a><a href="#map">癌症与地区</a><a href="#mech">致癌机制</a><a href="#act">怎么防护</a></nav>
+
+<section class="hero" id="hero">
+<h1>一口呼吸，<br>吸进了什么？</h1>
+<p class="lead">十二月的青岛，海风、红瓦、栈桥，偶尔也有一层灰白的雾。看不见的，是比头发丝细二十多倍的颗粒。这篇科普带你顺着一颗颗粒走一遍：它从哪来，怎么被标准衡量，怎么进入肺，又怎样一步步推动细胞走向癌变，以及我们能做些什么。</p>
+<svg viewBox="0 0 420 230" role="img" aria-label="头发丝、PM10、PM2.5 的尺寸对比">
+<circle cx="110" cy="115" r="105" fill="var(--mist)" stroke="var(--sub)"/>
+<text x="110" y="112" text-anchor="middle" fill="var(--ink)" font-size="15">人类头发丝</text><text x="110" y="134" text-anchor="middle" fill="var(--sub)" font-size="13">直径约 50–70 μm</text>
+<circle cx="285" cy="80" r="15" fill="var(--sea)"/><text x="310" y="85" fill="var(--ink)" font-size="14">PM10 ≤10 μm</text>
+<circle cx="285" cy="140" r="3.75" fill="var(--brick)"/><text x="296" y="145" fill="var(--ink)" font-size="14">PM2.5 ≤2.5 μm</text>
+<text x="230" y="200" fill="var(--sub)" font-size="12.5">按同一比例绘制：约 20–30 颗 PM2.5 并排＝一根头发的粗细</text>
+</svg>
+</section>
+
+<section id="qd">
+<h2>青岛的十二月，空气里有什么</h2>
+<p class="lead">青岛濒海，海风利于扩散，空气总体好于内陆城市。但冬季供暖、机动车排放叠加静稳天气，加上北方气团南下带来的区域传输，仍可能出现几天的颗粒物偏高。</p>
+<div class="note">说明：本页没有直接接入实时监测数据，下面的浓度对照器由你自己输入或拖动数值。想看青岛当天的真实数据，请查“青岛市生态环境局”或“中国环境监测总站”发布的实时空气质量。</div>
+<h3>点选污染物，看它的来龙去脉</h3>
+<div class="tabs" id="ptabs"></div>
+<div class="card" id="pinfo"></div>
+
+<h3>浓度对照器：这样的空气，算不算好</h3>
+<div class="card">
+<p style="margin:0">选中的污染物：<b id="cname"></b>　当前浓度 <input type="number" id="cnum" min="0" aria-label="浓度数值"> <span id="cunit"></span></p>
+<div class="track" id="trk"><div class="fill" id="fill"></div></div>
+<input type="range" id="crng" aria-label="浓度滑块">
+<p id="cres" style="margin-bottom:0"></p>
+</div>
+<h3>AQI 六个等级，对应怎样的日子</h3>
+<div class="lvl" id="lvl"></div>
+<div class="card" id="lvlinfo"></div>
+<p style="color:var(--sub);font-size:14.5px">标准怎么看：中国现行《环境空气质量标准》GB 3095-2012 的二级标准适用于居住区，PM2.5 年均 35、日均 75 μg/m³。世界卫生组织 2021 年指导值收得更紧，PM2.5 年均 5、日均 15 μg/m³。差距本身就说明：“达标”不等于“没有健康风险”。</p>
+</section>
+
+<section id="world">
+<h2>数字背后：每年数百万人</h2>
+<p class="lead">污染物不是只让人咳嗽几声。它是全球最大的环境健康风险之一。</p>
+<div class="stats">
+<div class="card"><div class="big">约 700 万</div>世卫组织估计，每年全球因室外与室内空气污染过早死亡的人数，主要死于心脏病、中风、慢阻肺、肺癌与呼吸道感染。</div>
+<div class="card"><div class="big">约 99%</div>世卫组织称，全球几乎所有人呼吸的空气都超过其指导值，低收入和中等收入国家受影响更重。</div>
+<div class="card"><div class="big">1 类致癌物</div>2013 年，国际癌症研究机构（IARC）把室外空气污染及其中的颗粒物评定为对人类致癌（1 类）。</div>
+</div>
+<h3>中国的情况</h3>
+<p>国际癌症研究机构（IARC）团队在《柳叶刀-呼吸病学》发表研究，估算了全球大气颗粒物（PM2.5）相关的肺腺癌负担。据该研究，中国是绝对负担最重的国家之一，这与人口基数大、历史上污染水平高相关。腺癌恰恰是不吸烟者中最常见的肺癌类型。</p>
+<p>也要看到另一面：2013 年“大气十条”以来，中国 PM2.5 浓度大幅下降，是全球改善最快的国家之一。污染的健康影响是长期累积的，今天的改善，要过很多年才会完全体现在癌症数据上。</p>
+</section>
+
+<section id="map">
+<h2>癌症地图与空气地图，重叠了吗</h2>
+<p>肺癌是中国发病和死亡最多的癌症。研究总体发现：长期暴露于更高 PM2.5 的人群，肺癌风险更高，即使不吸烟也如此。分布上有几个值得一提的线索：</p>
+<ul>
+<li><b>工业与供暖密集的北方和东北地区</b>：冬季燃煤、重工业集中，颗粒物与多环芳烃水平曾长期偏高。</li>
+<li><b>云南宣威</b>：并非因城市雾霾，而是家庭室内燃烟煤，造成极高的肺癌率，是“室内空气污染致癌”的经典案例。</li>
+<li><b>城市与农村差距缩小</b>：农村的室内燃料、烹饪油烟同样是风险。</li>
+</ul>
+<div class="note">相关不等于因果。肺癌分布还受吸烟率、职业暴露、氡、烹饪油烟、人口老龄化、筛查水平、遗传等共同影响。科学家用队列研究、控制吸烟等混杂因素后，仍发现了独立的 PM2.5 效应，但这条线不能被简单读成“哪里雾霾重，哪里癌症多”。</div>
+</section>
+
+<section id="mech">
+<h2>一颗 PM2.5，怎样推动细胞癌变</h2>
+<p class="lead">这是一个多步骤、长周期的过程。点开每一步看看。</p>
+<div class="steps" id="steps"></div>
+<div class="card" id="mdesc"></div>
+<p style="color:var(--sub);font-size:14.5px">一个关键新发现：2023 年《自然》上的研究提示，PM2.5 未必“制造”新突变。正常的肺里本就潜伏着带有 EGFR 等突变的细胞，污染更像一把火，通过炎症信号把它们唤醒。这也解释了为什么不吸烟者也会得肺腺癌。</p>
+</section>
+
+<section id="act">
+<h2>住在青岛，普通人怎么防护</h2>
+<p class="lead">原则：先减少暴露，再谈“补救”。选对工具，比买得多更重要。</p>
+<h3>先看今天的等级该怎么做</h3>
+<div class="card" id="actinfo"></div>
+<p style="color:var(--sub);font-size:14px;margin-top:-6px">在上面“AQI 等级”里点选等级，这里会同步变化。</p>
+
+<h3>口罩：该戴，但要戴对</h3>
+<ul>
+<li>想挡住 PM2.5，选 N95/KN95/KP95 或 KF94 等级的颗粒物防护口罩。普通棉布口罩、一般医用外科口罩对细颗粒的过滤和密合都有限。</li>
+<li>关键是<b>贴合</b>：捏紧鼻夹，口罩边缘与脸之间不能漏气，漏气的 N95 防护要大打折扣。</li>
+<li>一般 AQI 在重度以上、必须外出时再戴。有心肺疾病、孕妇、老人和儿童，建议先咨询医生，因为呼吸阻力会增加负担。</li>
+</ul>
+<h3>室内：净化器值得买，但要算一算</h3>
+<div class="card">
+<p style="margin:0">房间面积 <input type="number" id="ar" value="20" min="5" max="200"> m²　层高 <input type="number" id="ht" value="2.7" step=".1" min="2" max="5"> m</p>
+<p id="cadr" style="margin:10px 0 0"></p>
+</div>
+<ul>
+<li>选 HEPA 滤网、标有颗粒物 CADR（洁净空气量）的产品；少选以“负离子、臭氧”为卖点的产品，它们可能产生臭氧。</li>
+<li>净化器要放在你待得最久的卧室，门窗关好，持续低挡运行比短时开强挡好。</li>
+<li>通风：污染轻的下午开窗 10–15 分钟；重污染天关窗。炒菜开油烟机，避免室内烧香、吸烟。</li>
+<li>车内开内循环，并定期更换空调滤芯。</li>
+</ul>
+<h3>饮食：没有“吃了就排毒”的食物</h3>
+<div class="note">老实说：目前没有证据显示某种食物能“洗肺”或抵消污染的致癌作用。饮食的价值是提高整体抗炎、抗氧化底子，不能替代减少暴露。</div>
+<ul>
+<li><b>以天然食物为主</b>：每天多种蔬菜水果（十字花科如西兰花、卷心菜较受关注）、全谷物、豆类，地中海式饮食与较低的炎症水平相关。</li>
+<li><b>青岛有海鲜优势</b>：每周吃 1–2 次深海鱼（如三文鱼、鲭鱼），含 omega-3，对心血管有益。</li>
+<li><b>别吃高剂量补充剂</b>：大剂量 β-胡萝卜素补充剂在吸烟者中被发现反而增加肺癌风险，建议从食物而不是药片获取。</li>
+<li><b>少吃的</b>：烟熏、炭烤、焦糊类食物（含多环芳烃）；少饮酒。</li>
+<li>多喝水、保持运动有益整体健康，但没有“喝水把 PM2.5 冲走”这回事。</li>
+</ul>
+<h3>最有效的几件事</h3>
+<ul>
+<li><b>不吸烟、远离二手烟</b>，吸烟与污染对肺癌风险有叠加作用。</li>
+<li>高危人群（通常指 50–74 岁、吸烟史较长，或有肺癌家族史等）可咨询医生，做年度<b>低剂量螺旋 CT</b> 筛查。</li>
+<li>支持减排：公共交通、清洁取暖，减少露天焚烧，这是对所有人的“防护”。</li>
+</ul>
+</section>
+
+<footer>
+<p>主要依据：WHO《全球空气质量指南 2021》及空气污染死亡估算；IARC 专论第 109 卷（室外空气污染）；IARC 在《柳叶刀-呼吸病学》发表的 PM2.5 与肺腺癌全球负担研究；Hill 等，《自然》2023（空气污染物与 EGFR 突变肺癌促进）；GB 3095-2012；HJ 633-2012。</p>
+<p>本页为科普，不构成医疗建议。具体数据请以官方最新发布为准；有症状或健康顾虑，请咨询医生。</p>
+</footer>
+
+<script>
+const P=[
+{k:'PM2.5',n:'细颗粒物',d:'空气动力学直径≤2.5 μm 的颗粒，能深入肺泡，部分成分可进入血液。',s:'燃煤、机动车尾气、工业排放、秸秆和垃圾焚烧、烹饪与烧香；更大部分是 SO₂、NOx、挥发性有机物在空气中转化生成的“二次颗粒”。',h:'心脑血管疾病、慢阻肺、肺癌、儿童肺发育受损。',who:15,cn:75,u:'μg/m³',max:200,t:'24 小时平均'},
+{k:'PM10',n:'可吸入颗粒物',d:'直径≤10 μm，多被鼻腔和上呼吸道拦截，但仍会刺激气道。',s:'扬尘、建筑施工、道路尘、海盐与沙尘、燃烧。',h:'咳嗽、哮喘加重、呼吸道炎症。',who:45,cn:150,u:'μg/m³',max:300,t:'24 小时平均'},
+{k:'O₃',n:'臭氧',d:'地面臭氧不是直接排放，而是氮氧化物与挥发性有机物在阳光下反应生成，夏秋更高。',s:'机动车、溶剂涂料、石化的氮氧化物与 VOCs 在日照下光化学反应。',h:'刺激气道、降低肺功能、诱发哮喘。',who:100,cn:160,u:'μg/m³',max:300,t:'日最大 8 小时平均'},
+{k:'NO₂',n:'二氧化氮',d:'红棕色刺激性气体，是交通污染的指示物，也是生成臭氧和二次颗粒的原料。',s:'汽车尾气、燃煤和燃气燃烧、工业锅炉。',h:'儿童哮喘与呼吸道感染，气道炎症。',who:25,cn:80,u:'μg/m³',max:200,t:'24 小时平均'},
+{k:'SO₂',n:'二氧化硫',d:'燃煤的“老熟人”，遇水形成酸性物质，也是二次颗粒的前体物。',s:'燃煤发电与供暖、工业、船舶燃油（港口城市尤其相关）。',h:'刺激眼和呼吸道，诱发哮喘。',who:40,cn:150,u:'μg/m³',max:300,t:'24 小时平均'},
+{k:'CO',n:'一氧化碳',d:'无色无味，与血红蛋白结合力远强于氧，使血液“带氧”能力下降。',s:'燃料不完全燃烧：机动车、冬季燃煤取暖、室内炉具与热水器。',h:'头痛、头晕，高浓度可致命，对心脏病患者更危险。',who:4,cn:4,u:'mg/m³',max:12,t:'24 小时平均'}];
+const L=[
+['优','0–50','#2e9e5b','空气很好，正常活动。','所有人都可以正常户外活动。'],
+['良','51–100','#c9a400','可以接受。','极少数异常敏感人群应减少长时间剧烈运动。'],
+['轻度污染','101–150','#e07b00','敏感人群开始受影响。','心肺病患者、老人、儿童减少长时间户外剧烈运动；普通人影响不大。'],
+['中度污染','151–200','#d6403a','普通人也可能出现不适。','减少户外长时间运动；外出可戴 N95 类口罩；开启室内净化器。'],
+['重度污染','201–300','#8a2a6e','心肺疾病者症状加重。','尽量待在室内、关窗并开净化器；必须外出时戴好 N95；暂停户外锻炼。'],
+['严重污染','>300','#6b1a1a','健康人群也会明显受影响。','避免外出，室内保持净化；外出务必佩戴贴合的 N95/KN95；有症状及时就医。']];
+const M=[
+['吸入与沉积','PM2.5 越过鼻毛和黏液纤毛的“拦截”，到达细支气管与肺泡。表面吸附着重金属、多环芳烃（PAHs）、有机物等有害成分；肺泡巨噬细胞试图吞噬，却被“噎住”。'],
+['氧化应激','颗粒中的过渡金属（铁、铜等）和有机物能催化产生大量活性氧（ROS），超出细胞的抗氧化能力。多环芳烃还会被细胞内酶代谢成活性中间体，直接与 DNA 结合形成加合物。'],
+['DNA 损伤与修复受抑','活性氧会造成 DNA 碱基氧化（如 8-oxoG）和链断裂。研究提示，PM2.5 还可能下调部分 DNA 修复相关通路的活性，于是“损伤变多，修得更慢”，突变更易固定下来。'],
+['慢性炎症','持续刺激让巨噬细胞释放 IL-1β、IL-6、TNF-α 等炎症因子，激活 NF-κB 等通路。炎症环境促进细胞增殖、抵抗凋亡，还会改变组织微环境，有利于突变细胞生长。'],
+['克隆扩增与癌变','带有 EGFR、KRAS 等驱动突变的细胞在炎症信号下被“唤醒”，逃过清除，增殖成克隆。又经过多年累积的更多突变，才会逐步形成肿瘤。整个过程常常长达数年到数十年。']];
+const $=i=>document.getElementById(i);
+let pi=0,li=1;
+$('ptabs').innerHTML=P.map((p,i)=>`<button aria-pressed="${i==0}" data-i="${i}">${p.k}</button>`).join('');
+function showP(){const p=P[pi];
+$('pinfo').innerHTML=`<h3 style="margin-top:0">${p.k} · ${p.n}</h3><div class="kv"><b>是什么</b><span>${p.d}</span><b>从哪来</b><span>${p.s}</span><b>伤害</b><span>${p.h}</span><b>标准</b><span>WHO 2021：${p.who} ${p.u}；中国二级：${p.cn} ${p.u}（${p.t}）</span></div>`;
+$('cname').textContent=p.k+'（'+p.t+'）';$('cunit').textContent=p.u;const r=$('crng');r.max=p.max;r.step=p.max>50?1:.1;r.value=p.cn/2;$('cnum').value=r.value;upd();
+[...$('ptabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==pi));}
+const BP=[[0,0],[35,50],[75,100],[115,150],[150,200],[250,300],[350,400],[500,500]];
+function aqi(c){for(let i=1;i<BP.length;i++)if(c<=BP[i][0]){const[a,b]=BP[i-1],[x,y]=BP[i];return Math.round(b+(y-b)*(c-a)/(x-a))}return 500}
+function upd(){const p=P[pi],v=+$('cnum').value||0,m=p.max;$('fill').style.width=Math.min(100,v/m*100)+'%';
+$('trk').querySelectorAll('.mk').forEach(e=>e.remove());
+[['WHO',p.who],['国标',p.cn]].forEach(([n,x],j)=>{const e=document.createElement('span');e.className='mk';e.style.left=Math.min(100,x/m*100)+'%';e.style.top=(j?-22:-40)+'px';e.textContent=n+' '+x;$('trk').appendChild(e)});
+let t=`是 WHO 指导值的 <b>${(v/p.who).toFixed(1)}</b> 倍，是中国二级标准的 <b>${(v/p.cn).toFixed(1)}</b> 倍。`;
+if(p.k==='PM2.5'){const a=aqi(v);const i=a<=50?0:a<=100?1:a<=150?2:a<=200?3:a<=300?4:5;t+=`<br>按 PM2.5 单项折算，AQI 约 <b>${a}</b>，属于“${L[i][0]}”。`}
+$('cres').innerHTML=t}
+$('ptabs').onclick=e=>{if(e.target.dataset.i){pi=+e.target.dataset.i;showP()}};
+$('crng').oninput=e=>{$('cnum').value=e.target.value;upd()};
+$('cnum').oninput=e=>{$('crng').value=e.target.value;upd()};
+function showL(){$('lvl').innerHTML=L.map((l,i)=>`<button aria-pressed="${i==li}" data-i="${i}" style="border-left-color:${l[2]}">${l[0]}</button>`).join('');const l=L[li];
+$('lvlinfo').innerHTML=`<b style="color:${l[2]}">${l[0]}　AQI ${l[1]}</b><br>${l[3]}`;
+$('actinfo').innerHTML=`<b>当前选中：${l[0]}（AQI ${l[1]}）</b><br>${l[4]}`}
+$('lvl').onclick=e=>{if(e.target.dataset.i){li=+e.target.dataset.i;showL()}};
+let mi=0;$('steps').innerHTML=M.map((m,i)=>`<button aria-pressed="${i==0}" data-i="${i}" title="${m[0]}">${i+1}</button>`).join('');
+function showM(){$('mdesc').innerHTML=`<h3 style="margin-top:0">${M[mi][0]}</h3>${M[mi][1]}`;[...$('steps').children].forEach((b,i)=>b.setAttribute('aria-pressed',i<=mi))}
+$('steps').onclick=e=>{if(e.target.dataset.i){mi=+e.target.dataset.i;showM()}};
+function cadr(){const a=+$('ar').value||0,h=+$('ht').value||0,v=a*h;$('cadr').innerHTML=`房间体积约 ${v.toFixed(0)} m³。按每小时净化 5 次房间空气估算，建议颗粒物 CADR ≥ <b>${Math.ceil(v*5/10)*10} m³/h</b>（宁可选稍大的，更省电也更安静）。`}
+$('ar').oninput=$('ht').oninput=cadr;
+showP();showL();showM();cadr();
+</script>
+</body>
+</html>
