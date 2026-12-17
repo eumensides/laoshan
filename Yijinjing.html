@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>洗髓易筋 · 小说功法设定手册</title>
+<meta name="claude:search" content="依据《达摩洗髓易筋经》整理的玄幻武侠写作设定手册。可浏览功法体系、修炼阶梯、名词词典和小说化设定，搜索词条并复制到稿件中。">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&display=swap');
+:root{box-sizing:border-box;--bg:#e8eeec;--card:#f8fbfa;--ink:#17272e;--sub:#526a70;--a:#1f5c73;--g:#8a6410;--line:#c3d2cf;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101c21;--card:#17272e;--ink:#e2ecea;--sub:#93abae;--a:#7cc3d6;--g:#e0b455;--line:#2c434b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101c21;--card:#17272e;--ink:#e2ecea;--sub:#93abae;--a:#7cc3d6;--g:#e0b455;--line:#2c434b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 'Noto Serif SC',serif}
+main{max-width:860px;margin:auto;padding:24px 16px 60px}h1{font-size:clamp(30px,7vw,52px);font-weight:900;margin:12px 0 0;line-height:1.3}
+h2{font-size:21px;color:var(--a);margin:30px 0 8px}p{margin:6px 0}.s{color:var(--sub);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}button,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:4px 12px}button{cursor:pointer}
+nav button[aria-pressed=true]{background:var(--a);color:var(--bg);border-color:var(--a)}input{width:100%}
+.c{background:var(--card);border-left:4px solid var(--a);padding:10px 14px;margin:10px 0}.c.n{border-color:var(--g)}.c b{font-size:17px}
+.c button{float:right;font-size:12px;margin-left:8px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}.two .c{margin:0}
+.path{border:1px solid var(--line);background:var(--card);padding:12px;text-align:center}
+a.k{display:inline-block;border:1px solid var(--line);border-radius:12px;padding:0 10px;margin:3px;font-size:13px;color:var(--a);cursor:pointer;background:var(--bg)}.c p i{font-style:normal;font-weight:700;color:var(--a);margin-right:6px}.c p i.n{color:var(--g)}.c{scroll-margin-top:12px}table{border-collapse:collapse;font-size:14px;width:100%}td{border:1px solid var(--line);padding:4px 8px;vertical-align:top}
+</style></head><body><main>
+<h1>洗髓易筋</h1><p class="s">玄幻武侠设定手册。“真义”“法门”转述原书（附PDF页码），<span style="color:var(--g)">“入书”是新编设定</span>。点关联标签可跳转。</p>
+<nav id="nav"></nav><input id="q" placeholder="搜索，如：膜、日精、尾闾" aria-label="搜索"><div id="out"></div>
+<p class="s">底本：项扬惠等编《达摩洗髓易筋经》，1990。扫描本无文字层，仅抽读了部分页面；中篇只读了正身图开头几势，其余多数图势与附录未读。已略去辟谷、妇女禁忌、包治百病等内容。功效未经科学验证，请勿照练；直视太阳会损伤眼睛。</p></main><script>
+const D=`qx|总纲|清虚与脱换|25|入道的两块基石：清虚指内无滞障，脱换指外无挂碍。前者归《洗髓》，后者归《易筋》，两者俱备才能入定、出定。|内清静、外坚固。只易筋则成外壮，只洗髓则成枯禅；行易筋不可离洗髓，行洗髓正为收束易筋之功。|宗门入门两问：“你心里还挂着什么？你身上还怕着什么？”|yi:外功一路,xs:内功一路
+yi|总纲|“易”之真义|25-26|易是阴阳之道，是变化。变化虽出于阴阳，运用却在人：虚实、刚柔、动静皆可互换，高下、缓急、顺逆皆可调转。|病弱之身可经修炼转为坚实。要点在“换”而非单纯“增”：缺什么，化什么。|最高境界不是力大，而是“能换”：临敌一瞬由柔转刚、由实转虚。|jin:所易之物,qx:成就脱换
+jin|总纲|筋之九态|25-27|筋是人身经络，骨节之外、肌肉之内无处不有，联络周身、通行血脉，是精神的外在辅佐。禀赋生来各异。|弛则病，挛则瘦，靡则痿，弱则懈，缩则亡；壮则强，舒则长，劲则刚，和则康。修法即以舒易挛、以强易弱、以和易弛、以长易缩、以壮易靡。|天然的根骨体系：收徒先摸筋。九态决定资质、伤病和适合的兵器。最难得的是“和筋”，不最刚却最耐久。|mo:练筋须练膜,yi:变换之法
+mo|内壮|膜论|27-28|筋联络肢节，膜包贴骨骼；膜比筋软、比肉韧，居肉之内、骨之外。练筋易，练膜难，练气更难。|气到则膜起，气行则膜张。练筋不练膜，筋无所主；练膜不练筋，膜无所依；不练气，筋膜都撑不起来。先固根本，勿动怒忧思伤气。|“膜成”是内外高手的分水岭：外家筋粗力猛，膜成者受击如打在鼓满的皮囊上。|qi:靠气鼓荡,rou:用揉法催起,jin:与筋相依
+qi|内壮|精气神三宝|42-43|元精、元气、元神是先天根本，不同于体液、呼吸与思虑。气是运化的枢纽。|气分清浊，宜平和畅达；多言伤气、过虑伤精、久视伤神。|重伤者耗的是“元”字辈，丹药可补血肉，补不回元气。|mo:气足膜起,guan:气行过关,cai:外采以补
+nz|内壮|内壮三则|28|内壮重坚，外壮重勇；坚而能勇才是真勇。内壮根基长久。|一守中：仰卧解襟，掌按胸腹之间，含目光、匀鼻息、缄口、不动四肢。二不他想：意在掌下，意若跑去四肢，便落成外壮。三待充周：气积而不外溢，自能力足。|正道弟子最苦的一关是“有力不许用”。偷偷发劲者，当场见效，从此无缘内壮。|rou:守与揉同行,mo:气积则膜起,wt:内成后转外用
+rou|内壮|揉法三要|29|揉是磨砺筋骨。分三段，每段百日。|有节候：春月起功，天暖方可袒身。有定式：由右向左推，引气入血分。宜轻浅：如天地生物，渐次不骤；重则伤皮起斑，深则伤筋膜生热肿。|师父代弟子揉功是极重的恩情；仇家若在揉时下重手，可毁人根基。|nz:配合守中,mo:催膜腾起,bai:百日一段
+cai|高阶秘法|太阳太阴采咽法|29-30|日之精、月之华，二气交融而化生万物。采之以益神智、化凝滞、长清灵。原书称之为一部大功，唯有恒心、信心者能享用。|日取于朔（月初，气方新），寅卯时登高默对；月取于望（金水盈满），戌亥时为之。调匀鼻息，细吸光华满一口，闭息凝神，缓缓咽下，以意送至中宫，为一咽；凡七咽，静守片时。阴雨可在初二初三、十六十七补取，过此则日昃月亏，不足取。自初功至终身不可间断。|定为“天阶”：须内壮已成方能承受，未成者采日则燥火焚心，采月则寒气凝脉。一年只有二十四个正日，连阴雨的年份便是修士荒年；朔望之夜各派设防，夺高台如夺灵脉。阳脉修士贪日、阴脉修士贪月，偏采者性情渐变。|qi:外气补内气,nz:须先有根基,guan:阴阳相济助通关,ji:天时所限
+wt|招式|韦驮劲十二势|138-141|原书用于易筋的辅助功架，重在伸筋拔骨。要领反复强调气定、神敛、目注、舌抵上腭。|见“十二势表”。|可作外门必修：十二势打底，内门才传揉膜与采咽。掉尾势常为收功，暗合督脉一线。|jin:伸筋拔骨,nz:内外相济
+guan|周天|三关与河车|189-190|背后尾闾、夹脊、玉枕为后三关。气循环搬运如水车，故称河车。炼精化气、炼气化神、炼神还虚为三重关口。|气由后脊上行、由身前下降；舌抵上腭为鹊桥接引。宜绵绵自然，不可憋逼。|尾闾关考耐心，夹脊关撞旧伤，玉枕关撞执念。每关对应一段人物心结。|qi:所运之物,huo:快慢在火候,xs:关通后归于清净
+huo|周天|火候与温养|190-194|呼吸轻重缓急、进退时机谓之火候。意念强催为武火，绵绵守护为文火。得气后静养称温养，中途停火涤燥称沐浴。|该进时进，该停时停；不催不逼，似有似无。|走火不是神秘天罚，而是“火候错了”：急功者武火不撤，经脉如空锅干烧。高人靠听呼吸即可诊断。|guan:控河车,ji:过则受损
+bai|次第|百日到九年|56,198-201|七日一小复，百日筑基，一年小周天，三年小成，九年大成，十二年大周天。根器上者更快。|初月揉，二月气聚、凹处加杵，三四月轻槌，百日气满时忌引气外用；五至八月石袋拍打两肋至肩，约二百日后运气入脊充督脉。次序不可乱。|境界名：揉尘、聚气、腾膜、百日关、石衣、通督、小成、大成。百日关前动手者，气散入四肢，终身只是勇夫。|rou:起手功夫,mo:膜起为验,guan:通督接周天
+xs|洗髓|洗髓经六义|31-35|无始钟气：万物同禀一气。四大假合：身是暂聚。凡圣同归：凡圣之别在迷悟。物我一致。行住坐卧皆修。洗髓还原：返归本来。|易筋功成后，食少、多静，五更起坐，按摩、叩齿、调息；行如探路，坐如山，卧如弓。|终极考验不是打赢谁，而是放得下。主角练成时，招式反而越来越少。|qx:成就清虚,yi:收束易筋,nz:筋固后方可深修
+ji|戒律|天时与情志之忌|52-55|天时乱、身心乱则不可强行功。大怒伤肝、大哀伤肠、过劳过静亦各有损。|疾雷暴雨、大雾、日月蚀、酷寒盛暑、大醉过饱时停功。征兆：精足不思淫，气足不思食，神足不思睡。|决战常选雷雨或日蚀之日；攻心战术是先报丧、后动手。|cai:断采咽,huo:乱火候,qi:散气`.split('\n').map(l=>{const[id,k,t,p,a,b,c,r]=l.split('|');return{id,k,t,p,a,b,c,r:r.split(',').map(x=>x.split(':'))}});
+const W='韦驮献杵一|直立，环拱当胸，气定神敛|守门礼\n韦驮献杵二|足趾拄地，两手平开，心平气静|定桩\n韦驮献杵三|掌托天门，足尖着地，咬牙舌抵|撑山\n摘星换斗|单手擎天覆头，目注掌内，左右交换|夜练观星\n倒拽九牛尾|前弓后伸，小腹松，力在两膀，目注拳|缠夺\n出爪亮翅|挺身怒目，推手向前，收回，凡七次|破门掌\n九鬼拔马刀|侧首弯肱，抱顶及颈，左右相轮|反手拔刃\n三盘落地|张目咬牙下蹲，翻掌托起如负千斤|千斤坠\n青龙探爪|左右探爪，力周肩背，围收过膝|长臂擒拿\n卧虎扑食|分足屈伸，昂头前探，指尖拄地|贴地突袭\n打躬|两手抱脑，俯首至膝，掩耳调息|闭听内视\n掉尾|膝直膀伸，推手至地，瞪目昂首|收功'.split('\n').map(x=>x.split('|'));
+`s1|七重境界|一 揉膜（初月）→二 气生（百日内）→三 腾膜（百日，内壮）→四 通督（周天初成）→五 洗髓（三年小成，五感清明）→六 换骨（九年大成，寒暑不侵）→七 还虚（十二年以上，传说之境）。|bai:取材,mo:第三重
+s2|代价法则|气如水：渠未成而水先至，必决堤。越级引气外放者，力大一时，经脉从此淤塞，终身止步。反派可走此路。|nz:违背三则,huo:走火之源
+s3|两脉之争|“铁筋院”主张先身后心，出手刚猛而寿短；“澄髓院”主张先心后身，灵觉超群而体弱。主角须补全失散的另一半经文。|qx:两基分裂,xs:澄髓所宗
+s4|瓶颈设计|尾闾难在耐心，夹脊难在旧伤，玉枕难在执念。每破一关配一段心结，让突破有情节分量。|guan:三关
+s5|战力制衡|采气依赖朔望，雷雨日蚀不能运功，大悲大怒会散气。高手因此有可被算计的时机。|cai:朔望之限,ji:可乘之机
+s6|辨人线索|内行看呼吸长短、眼神开合、掌上茧位（石袋拍打者肋侧皮韧而无块垒），可识破对手境界。|jin:摸筋识人,bai:辨境界
+s7|描写·初得气|第四十七夜，掌下忽然有物一跳，像冰层底下游过一尾活鱼。他想追，它便散了；他不追，它又缓缓聚回脐上三寸。|rou:揉功场景
+s8|描写·过玉枕|那口气抵在脑后，如叩一扇锈死的铁门。师父只说了两个字：“别推。”他松开念头，门后传来潮声。|guan:过关场景`.split('\n').forEach(l=>{const[id,t,c,r]=l.split('|');D.push({id,k:'小说情节',t,n:1,a:'',b:'',c,r:r.split(',').map(x=>x.split(':'))})});
+const $=i=>document.getElementById(i),nav=$('nav'),out=$('out'),q=$('q'),name=Object.fromEntries(D.map(e=>[e.id,e.t]));let cur='全部';
+D.forEach(e=>D.forEach(f=>f.r.forEach(([to,v])=>{if(to==e.id&&!e.r.some(x=>x[0]==f.id))(e.back??=[]).push([f.id,v])})));
+function draw(){const s=q.value.trim();out.innerHTML=!s&&cur=='全部'?'<h2>体系总脉</h2><div class="path">清虚（洗髓）＋ 脱换（易筋）<br>↓<br>揉法 → 守中积气 → 膜起筋和（内壮）<br>↓ 采日月精华以补之，忌天时情志以护之<br>河车过三关（火候调节）<br>↓<br>洗髓还原</div>':'';
+D.filter(e=>s?(e.t+e.a+e.b+e.c+(e.id=='wt'?W.join():'')).includes(s):cur=='全部'||e.k==cur).forEach(e=>{const c=document.createElement('div');c.className=e.n?'c n':'c';c.id=e.id;
+const rel=[...e.r,...(e.back||[])].map(([i,v])=>`<a class="k" tabindex="0" data-i="${i}">${name[i]} · ${e.r.some(x=>x[0]==i)?v:'相关'}</a>`).join('');
+c.innerHTML=`<button>复制</button><b>${e.t}</b> <span class="s">${e.k}，PDF第${e.p}页</span><p><i>真义</i>${e.a}</p>${e.id=='wt'?'<table><tr><td>势名</td><td>动作</td><td style="color:var(--g)">入书用法</td></tr>'+W.map(w=>'<tr><td>'+w.join('<td>')).join('')+'</table>':`<p><i>法门</i>${e.b}</p>`}<p><i class="n">入书</i>${e.c}</p>${rel}`;
+if(e.n)c.innerHTML=`<button>复制</button><b>${e.t}</b> <span class="s">新编设定</span><p>${e.c}</p>${rel}`;
+const b=c.querySelector('button');b.onclick=()=>navigator.clipboard.writeText(e.n?e.t+'：'+e.c:[e.t,e.a,e.id=='wt'?W.map(w=>w.join('：')).join('\n'):e.b,'设定：'+e.c].join('\n')).then(()=>b.textContent='已复制',()=>b.textContent='请手动选取');out.append(c)});
+if(!out.children.length)out.textContent='没有匹配条目，换个词试试。';
+[...nav.children].forEach(b=>b.setAttribute('aria-pressed',!s&&b.textContent==cur))}
+out.onclick=e=>{const i=e.target.dataset.i;if(i){cur='全部';q.value='';draw();$(i).scrollIntoView()}};out.onkeydown=e=>{if(e.key=='Enter'&&e.target.dataset.i)e.target.click()};
+['全部',...new Set(D.map(e=>e.k))].forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>{cur=k;q.value='';draw()};nav.append(b)});
+q.oninput=draw;draw();
+</script></body></html>
