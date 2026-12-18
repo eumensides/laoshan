@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>快乐化学指南：七大“幸福物质”与情绪急救站</title>
+<meta name="claude:search" content="一个中文互动科普页面，把多巴胺、内啡肽、血清素、催产素、GABA、苯乙胺、乙酰胆碱等“幸福激素”逐一核对，并附证据等级和参考文献。点击情绪标签可查看对应的化学机制与小行动，类似情绪急救卡或神经科学速查表。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8ff;--card:#fff;--tx:#1d2340;--mu:#5d6590;--ac:#6c5ce7;--bd:#e3e7fa;--g:#1fa971;--y:#e8a100;--r:#e5484d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141731;--card:#1e2245;--tx:#eef0ff;--mu:#a4abd6;--ac:#a29bfe;--bd:#30356a;--g:#3ddc97;--y:#ffc94d;--r:#ff7b80}}
+:root[data-theme="dark"]{--bg:#141731;--card:#1e2245;--tx:#eef0ff;--mu:#a4abd6;--ac:#a29bfe;--bd:#30356a;--g:#3ddc97;--y:#ffc94d;--r:#ff7b80}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 -apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+main{max-width:920px;margin:auto;padding:20px 16px 60px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.2;margin:.3em 0}
+h2{margin:2em 0 .6em;font-size:22px}
+.hero{text-align:center;padding:24px 8px}
+.hero p{color:var(--mu);max-width:560px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px;transition:.2s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg)}
+.card .e{font-size:34px}
+.card h3{margin:.2em 0;font-size:18px}
+.tag{display:inline-block;font-size:12px;padding:1px 9px;border-radius:99px;border:1px solid var(--bd);color:var(--mu);margin:2px 3px 2px 0}
+.ev{font-weight:700;font-size:13px}.ev.s{color:var(--g)}.ev.m{color:var(--y)}.ev.w{color:var(--r)}
+.small{font-size:14px;color:var(--mu)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:7px 14px;font:inherit;cursor:pointer}
+.chip.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+#out{margin-top:14px;background:var(--card);border:2px dashed var(--ac);border-radius:18px;padding:18px}
+#out b.big{font-size:20px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0;font-weight:600}
+.flow span{background:var(--bg);border:1px solid var(--bd);padding:4px 12px;border-radius:12px}
+.myth{background:var(--card);border-left:5px solid var(--y);border-radius:12px;padding:12px 16px;margin:10px 0}
+ol.refs{padding-left:1.4em;font-size:14px;color:var(--mu)}
+ol.refs li{margin:5px 0}
+.leg span{margin-right:14px}
+footer{margin-top:40px;font-size:13px;color:var(--mu);text-align:center}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+<div style="font-size:52px">🧪😊</div>
+<h1>快乐化学指南</h1>
+<p>把“幸福激素七大来源”和“情绪→物质→小行动”两张图，核对成一份有证据等级的速查表。点一点，看看你的情绪该怎么养。</p>
+</div>
+
+<h2>① 七大“幸福物质”，一图看懂</h2>
+<p class="small leg">证据等级：<span class="ev s">●强</span><span class="ev m">●中</span><span class="ev w">●弱／有争议</span>　数字 [n] 对应文末文献</p>
+<div class="grid" id="cards"></div>
+
+<h2>② 情绪急救站：点一个你现在的感受</h2>
+<div class="chips" id="chips"></div>
+<div id="out"><span class="small">👆 选一个情绪，我会告诉你原图怎么说、科学怎么说。</span></div>
+
+<h2>③ 框架升级：原图里需要修正的地方</h2>
+<div class="myth"><b>“激素”其实是个统称。</b>多巴胺、血清素、GABA、乙酰胆碱主要是神经递质；内啡肽、催产素是神经肽，兼具激素作用；内源性大麻素是脂质信号分子；苯乙胺只是微量胺。严格说，它们不都是“激素”。</div>
+<div class="myth"><b>“某物质＝某种快乐”过于简化。</b>多巴胺更像“想要”和“预期”，而不是“愉悦本身”[1][2]。血清素“抗抑郁”的单一理论也受到系统综述质疑[24]。</div>
+<div class="myth"><b>杏仁核不是物质。</b>第二张图“杏仁核↓”写的是脑区而非化学物质。有研究显示睡眠不足会削弱前额叶对杏仁核的调控[21]，正念减压与杏仁核结构变化相关[27]。</div>
+<div class="myth"><b>“食物＝直接补充脑内化学物质”多半夸大。</b>黑巧克力含微量内源性大麻素类物质[22]，但剂量很低，不能当作“吃了就升高”的证据；坚果、口香糖对应乙酰胆碱的说法，目前缺乏直接证据。</div>
+<div class="myth"><b>“闭环”更靠谱：</b>行为→感受→脑反应→更稳定的习惯。运动、睡觉、光照、社交这些“大块头”证据最扎实，食物小技巧更像锦上添花。</div>
+
+<h2>④ 参考文献</h2>
+<ol class="refs" id="refs"></ol>
+<footer>科普整理，不构成医疗建议。若情绪低落持续两周以上，请寻求专业帮助。</footer>
+</main>
+<script>
+var R=["Schultz W. (1997). A neural substrate of prediction and reward. Science, 275, 1593–1599.","Berridge KC, Robinson TE. (1998). What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience? Brain Res Rev, 28, 309–369.","Small DM et al. (2001). Changes in brain activity related to eating chocolate. Brain, 124, 1720–1733.","Boecker H et al. (2008). The runner’s high: opioidergic mechanisms in the human brain. Cereb Cortex, 18, 2523–2531.","Fuss J et al. (2015). A runner’s high depends on cannabinoid receptors in mice. PNAS, 112, 13105–13108.","Raichlen DA et al. (2012). Wired to run: exercise-induced endocannabinoid signaling in humans and cursorial mammals. J Exp Biol, 215, 1331–1336.","Lambert GW et al. (2002). Effect of sunlight and season on serotonin turnover in the brain. Lancet, 360, 1840–1842.","Young SN. (2007). How to increase serotonin in the human brain without drugs. J Psychiatry Neurosci, 32, 394–399.","Light KC et al. (2005). More frequent partner hugs and higher oxytocin levels are linked to lower blood pressure and heart rate in premenopausal women. Biol Psychol, 69, 5–21.","Heinrichs M et al. (2003). Social support and oxytocin interact to suppress cortisol and subjective responses to psychosocial stress. Biol Psychiatry, 54, 1389–1398.","Nagasawa M et al. (2015). Oxytocin-gaze positive loop and the coevolution of human-dog bonds. Science, 348, 333–336.","Streeter CC et al. (2010). Effects of yoga versus walking on mood, anxiety, and brain GABA levels. J Altern Complement Med, 16, 1145–1152.","Marazziti D et al. (1999). Alteration of the platelet serotonin transporter in romantic love. Psychol Med, 29, 741–745.","Aron A et al. (2005). Reward, motivation, and emotion systems associated with early-stage intense romantic love. J Neurophysiol, 94, 327–337.","Hasselmo ME. (2006). The role of acetylcholine in learning and memory. Curr Opin Neurobiol, 16, 710–715.","Park DC et al. (2014). The impact of sustained engagement on cognitive function in older adults: the Synapse Project. Psychol Sci, 25, 103–112.","Bunzeck N, Düzel E. (2006). Absolute coding of stimulus novelty in the human substantia nigra/VTA. Neuron, 51, 369–379.","Tomova L et al. (2020). Acute social isolation evokes midbrain craving responses similar to hunger. Nat Neurosci, 23, 1597–1605.","Hunt MG et al. (2018). No more FOMO: limiting social media decreases loneliness and depression. J Soc Clin Psychol, 37, 751–768.","Conner TS et al. (2017). Let them eat fruit! The effect of fruit and vegetable consumption on psychological well-being in young adults. PLoS ONE, 12, e0171206.","Yoo SS et al. (2007). The human emotional brain without sleep: a prefrontal amygdala disconnect. Curr Biol, 17, R877–R878.","di Tomaso E, Beltramo M, Piomelli D. (1996). Brain cannabinoids in chocolate. Nature, 382, 677–678.","Kreutz G et al. (2004). Effects of choir singing or listening on secretory immunoglobulin A, cortisol, and emotional state. J Behav Med, 27, 623–635.","Moncrieff J et al. (2023). The serotonin theory of depression: a systematic umbrella review of the evidence. Mol Psychiatry, 28, 3243–3256.","Dunn AL et al. (2005). Exercise treatment for depression: efficacy and dose response. Am J Prev Med, 28, 1–8.","Cohen S et al. (2015). Does hugging provide stress-buffering social support? Psychol Sci, 26, 135–147.","Hölzel BK et al. (2010). Stress reduction correlates with structural changes in the amygdala. Soc Cogn Affect Neurosci, 5, 11–17."];
+var C=[
+["🎯","多巴胺","预期与动力","吃喝·达成目标·睡眠·泡澡","m","核心是“想要”和“学习奖励”，不只是爽[1][2]。美食会激活奖励回路[3]；睡眠、泡澡的直接证据较少。"],
+["🏃","内啡肽","天然止痛","跑步·游泳","m","“跑者高潮”的阿片系统参与有脑成像证据[4]；同时内源性大麻素也很关键[5][6]。运动对抑郁有剂量效应[25]。"],
+["☀️","血清素","稳定与满足","阳光·规律作息·健康饮食","m","日照与脑内血清素周转相关[7]；饮食和运动可影响其合成[8]。“补血清素”别被神化[24]。"],
+["🤗","催产素","连接与信任","拥抱·谈心·相爱","m","伴侣拥抱与催产素更高、血压更低相关[9]；社会支持配合催产素可降低压力反应[10]；与狗对视也会升高[11]。"],
+["🧘","GABA","踩刹车的镇静","思考·肢体放松","m","瑜伽后脑内GABA上升，情绪更好[12]。样本较小，但方向一致。"],
+["💘","苯乙胺","心动的火花","恋爱初期","w","恋爱初期血清素转运体与奖励回路确有变化[13][14]，但“苯乙胺＝恋爱”缺乏直接证据，口服也很快被代谢。"],
+["📚","乙酰胆碱","专注与学习","新技能·探索新事物","m","乙酰胆碱对注意与记忆编码重要[15]；持续学习新技能能提升认知[16]；新奇刺激会激活多巴胺中脑[17]。"]];
+var S=[
+["孤独感","催产素","↑","拥抱亲友／抚摸宠物","m","孤立会激活类似饥饿的渴望信号[18]；拥抱和人宠互动与催产素相关[9][11]。"],
+["无聊","去甲肾上腺素（原图）","↑","学习新技能","m","更稳妥的解释是“新奇→多巴胺／乙酰胆碱”[16][17]。去甲肾上腺素说法证据弱。"],
+["决策疲劳","乙酰胆碱（原图）","↑","吃坚果","w","坚果与乙酰胆碱的链条缺乏直接证据。建议：休息、先睡好、减少选择数量。"],
+["自卑","血清素","↑","吃水果","w","吃水果与心理健康的随机试验有正面结果[20]，但不是靠“补血清素”。建议叠加晒太阳和运动[7][25]。"],
+["嫉妒","血清素（原图）","↑","减少社交媒体浏览","m","限制社交媒体可降低孤独和抑郁[19]；血清素环节证据弱。"],
+["思虑","GABA","↑","专注走路","m","行走与放松类练习可改善情绪焦虑[12]；专注当下有助于降低杏仁核反应[27]。"],
+["疏离感","内源性大麻素","↑","吃黑巧克力","w","巧克力里的量很低[22]。运动更可靠[6]；疏离感也可以靠真实社交修复[18]。"],
+["疑神疑鬼","杏仁核（脑区）","↓","规律作息","m","睡眠不足会削弱前额叶对杏仁核的控制[21]。这里“杏仁核”是脑区，不是物质。"],
+["精神恍惚","乙酰胆碱（原图）","↑","咀嚼口香糖","w","咀嚼与专注的关系证据零散。建议：补水、补觉、起身活动。"],
+["分离焦虑","催产素","↑","自我拥抱","w","“自我拥抱”缺乏直接证据；与真人拥抱的证据更扎实[9][26]。"],
+["坐立不安","内啡肽","↑","大声唱歌","m","合唱可降低皮质醇、改善情绪[23]；也可以改成快走或拉伸[25]。"]];
+function L(s){return s.replace(/\[(\d+)\]/g,function(m,n){return '<sup><a href="#r'+n+'" style="color:var(--ac)">['+n+']</a></sup>'})}
+var EV={s:"强",m:"中",w:"弱"};
+document.getElementById("cards").innerHTML=C.map(function(c){return '<div class="card"><div class="e">'+c[0]+'</div><h3>'+c[1]+' <span class="small">'+c[2]+'</span></h3><div>'+c[3].split("·").map(function(t){return '<span class="tag">'+t+'</span>'}).join("")+'</div><p class="small">'+L(c[5])+'</p><span class="ev '+c[4]+'">●证据：'+EV[c[4]]+'</span></div>'}).join("");
+var ch=document.getElementById("chips");
+ch.innerHTML=S.map(function(s,i){return '<button class="chip" data-i="'+i+'">'+s[0]+'</button>'}).join("");
+ch.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;
+[].forEach.call(ch.children,function(x){x.classList.remove("on")});b.classList.add("on");
+var s=S[+b.dataset.i];
+document.getElementById("out").innerHTML='<div class="flow"><span>'+s[0]+'</span>→<span>'+s[1]+' '+s[2]+'</span>→<span>'+s[3]+'</span></div><p><b class="big ev '+s[4]+'">证据：'+EV[s[4]]+'</b></p><p>'+L(s[5])+'</p>'});
+document.getElementById("refs").innerHTML=R.map(function(r,i){return '<li id="r'+(i+1)+'">'+r+'</li>'}).join("");
+</script>
+</body>
+</html>
