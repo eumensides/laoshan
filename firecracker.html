@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>爆竹声远，年味何处寻</title>
+<meta name="claude:search" content="一篇关于年味渐淡的中文图文长页，从雪压竹林、街头鞭炮写到禁放与风筝，引用古诗。可以点按钮撒一场鞭炮红纸，颜色随阅读由红褪成灰。">
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--ink:#1d2730;--red:#b81c22;--mid:#8d4a4c;--grey:#6b7176;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a24;--ink:#e6edf2;--red:#ff6259;--mid:#c59092;--grey:#98a3ad;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111a24;--ink:#e6edf2;--red:#ff6259;--mid:#c59092;--grey:#98a3ad;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/2 "Noto Serif SC","Songti SC",serif;overflow-x:hidden}
+main{max-width:38em;margin:auto;padding:0 22px 80px}
+h1,h2,blockquote{font-family:"Ma Shan Zheng","KaiTi",serif;font-weight:400}
+header{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+h1{writing-mode:vertical-rl;font-size:clamp(52px,13vw,88px);line-height:1.35;color:var(--red);margin:0 0 28px;letter-spacing:.08em;height:5.6em}
+button{font:inherit;background:var(--red);color:var(--bg);border:0;padding:6px 26px;border-radius:3px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section{margin-top:96px}
+h2{font-size:38px;margin:0 0 12px;color:var(--c);line-height:1.4}
+blockquote{margin:28px 0;font-size:27px;line-height:1.8;text-align:center;color:var(--c)}
+cite{display:block;font:normal 14px "Noto Serif SC",serif;color:var(--grey)}
+p{text-indent:2em;margin:0 0 1em}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+figure{margin:32px auto;max-width:360px}
+video{display:block;width:100%;aspect-ratio:9/16;border-radius:4px;background:#000}
+figcaption{font-size:14px;color:var(--grey);text-align:center;line-height:1.8;margin-top:8px}
+footer{margin-top:96px;font-size:13px;line-height:1.8;color:var(--grey)}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<main>
+<header>
+<h1>爆竹声远<br>　年味何寻</h1>
+<p style="text-indent:0">雪落过，炮响过，风筝飞过。<br>后来，年越过越安静了。</p>
+<button id="b">放一挂“电子鞭炮”</button>
+</header>
+
+<section style="--c:var(--red)">
+<h2>一　雪压竹林，天地替人放爆竹</h2>
+<blockquote>夜深知雪重，时闻折竹声。<cite>白居易《夜雪》</cite></blockquote>
+<p>从前，城还很小，山野还很大。村前屋后，是一片连着一片的竹海。隆冬岁末，一场大雪悄悄落下，一层、两层、三层……竹子弯了腰，又咬着牙撑了半夜。忽然，“啪！”的一声脆响，紧接着噼里啪啦，响彻山谷。</p>
+<p>雀儿惊飞，黄狗竖起耳朵，灶膛边的娃娃从被窝里探出头来。我总愿意相信，那就是天地间最早的爆竹：不花一文钱，却让万物都听见了——旧年要走，新年要来了。</p>
+<figure><video controls playsinline preload="metadata" poster="bamboo.jpg" src="bamboo.mp4"></video><figcaption>山野里的“天然爆竹”：冰雪压弯了竹林。打开声音听一听。<br>视频来源：小红书用户 Hiker</figcaption></figure>
+</section>
+
+<section style="--c:var(--red)">
+<h2>二　一根竹竿，挑起满街欢喜</h2>
+<blockquote>爆竹声中一岁除，<br>春风送暖入屠苏。<cite>王安石《元日》</cite></blockquote>
+<p>后来，竹林退到了远方，脚下换成柏油和水泥。可年味没有走，它爬上了一根长长的竹竿。父亲把鞭炮高高挑起，母亲在门里喊“小心点”，孩子捂着耳朵，又偏偏从指缝里偷听。</p>
+<p>硝烟呛鼻，红屑满地，像给整条街铺了一层喜气。第二天一早，蹲在纸屑里翻找没炸响的小炮仗，便是一个孩子最富有的时刻。</p>
+</section>
+
+<section style="--c:var(--mid)">
+<h2>三　一纸禁令，除夕静了下来</h2>
+<p>再后来，工厂的烟囱多了，路上的汽车挤了，天空常常灰蒙蒙的。年还没到，雾霾先到了。而治污的清单上，爆竹成了最先被点名的那一个。</p>
+<p>在青岛，市南、市北、李沧三区早已全域禁放；2026年秋天前后，崂山、城阳、即墨等区也陆续划定全域禁放。理由之一，是减少大气污染。可一年三百多天的尾气与烟尘，难道要让除夕这几声响来背？想来，真有几分可笑，又有几分心酸。</p>
+<p>于是零点的钟声敲响时，窗外静悄悄的。手机里的红包抢得热闹，抬起头，却不知年是从哪一秒开始的。</p>
+</section>
+
+<section style="--c:var(--grey)">
+<h2>四　连风筝，也要收线了吗</h2>
+<blockquote>儿童散学归来早，<br>忙趁东风放纸鸢。<cite>高鼎《村居》</cite></blockquote>
+<p>2026年3月1日至12日，全国两会期间，北京全市禁止升放风筝和气球。为的是空中安全，期限也只有十二天。可看到“禁止”二字落在风筝上，心里还是咯噔一下：那可是我们80后、90后的整个春天啊。</p>
+<p>是谁攥着线轴在田埂上疯跑？是谁因为气球脱了手，仰着脖子哭了半条街？我们怕的从来不是某一纸通告，而是“暂时不许”听得多了，孩子们渐渐忘了，天空原本可以用来玩耍。</p>
+</section>
+
+<section style="--c:var(--red)">
+<h2>尾声　把年味找回来</h2>
+<p>蓝天要守，平安要护，这些都没有错。只是治理之外，能不能也给记忆留一扇窗？划一片可以燃放的空地，定一个可以热闹的时辰，留一块能放风筝的草坪。</p>
+<p>因为年味从来不只是火药味。它是盼了一整年的心跳，是一家人挤在门口的笑声，是“又长大一岁”的郑重其事。愿多年以后，我们的孩子读到“爆竹声中一岁除”，不必问一句：爆竹，是什么声音？</p>
+</section>
+
+<footer>事实依据：青岛市及各区禁放通知（2026年）、北京市公安局2026年全国两会期间空中安全通告。把雪压竹声比作最早的爆竹，是本文的文学想象；据《荆楚岁时记》等记载，爆竹源自正月初一火烧竹子、爆裂驱邪的习俗。</footer>
+</main>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fit(){c.width=innerWidth;c.height=innerHeight}fit();onresize=fit;
+const snow=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*2}));
+let bits=[];
+document.getElementById('b').onclick=()=>{for(let i=0;i<160;i++)bits.push({x:c.width/2,y:c.height*.7,u:(Math.random()-.5)*14,v:-Math.random()*15,a:Math.random()*6})};
+function draw(){x.clearRect(0,0,c.width,c.height);
+const fade=Math.max(0,1-scrollY/innerHeight);
+x.fillStyle='rgba(140,165,190,'+(.25+.4*fade)+')';
+for(const s of snow){if(!calm)s.y=(s.y+s.r*.0005)%1;x.beginPath();x.arc(s.x*c.width,s.y*c.height,s.r,0,7);x.fill()}
+x.fillStyle='#d3252b';
+bits=bits.filter(p=>p.y<c.height+20);
+for(const p of bits){p.x+=p.u;p.y+=p.v;p.v+=.4;p.u*=.98;p.a+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillRect(-4,-3,9,6);x.restore()}
+requestAnimationFrame(draw)}draw();
+</script>
+</body></html>
